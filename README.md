@@ -1,6 +1,6 @@
 # Suhoor Circle
 
-**Ramadan, kept together — for students living away from family.**
+**Ramadan, kept together, for students living away from family.**
 
 At home, someone wakes you for suhoor, someone sets the table at maghrib, and someone
 notices when you haven't read your juz. Away at school, all of that structure disappears
@@ -9,7 +9,7 @@ at exactly the moment midterms hit.
 Suhoor Circle rebuilds it with the people around you. You join a pod of three to six
 friends and the pod wakes each other for suhoor. You tap **I'm up**, you see who else is
 awake, and whoever hasn't checked in gets surfaced to the rest of the pod with a one-tap
-call button — because a browser notification can't wake a sleeping person at 4am, but a
+call button — because a browser notification can't wake a sleeping person at 4 ams, but a
 friend calling can.
 
 On the same pod sit the other pieces of the structure that went missing: who's hosting
@@ -46,7 +46,7 @@ Open <http://localhost:8080>.
 ## Demo mode vs live mode
 
 Out of the box the app runs in **demo mode**: creating a pod seeds three podmates, three
-clean nights of history, an open iftar table and a partly-claimed khatm, so every screen
+clean nights of history, an open iftar table and a partly claimed khatm, so every screen
 is populated and the whole flow is clickable. State saves to `localStorage`.
 
 For **live mode** — real pods shared across real phones:
