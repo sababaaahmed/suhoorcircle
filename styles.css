@@ -33,7 +33,7 @@ html, body {
 }
 
 body {
-  background-image: url("assets/tile.svg");
+  background-image: url("tile.svg");
   background-size: 210px;
   background-attachment: fixed;
 }
