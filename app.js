@@ -321,7 +321,7 @@ function viewOnboard() {
   const wrap = el(`<div></div>`);
   wrap.append(el(`
     <div class="welcome">
-      <img src="assets/motif.svg" alt="" />
+      <img src="motif.svg" alt="" />
       <h1>Suhoor Circle</h1>
       <p>Ramadan, kept together — for students living away from family.</p>
     </div>`));
