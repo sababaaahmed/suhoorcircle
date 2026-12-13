@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
+  <rect width="160" height="160" fill="#FAF6EC"/>
+  <g stroke="#2F5F9E" stroke-width="1.6" fill="none" opacity="0.5">
+    <path d="M0 80 Q 40 40 80 80 Q 120 120 160 80"/>
+    <path d="M80 0 Q 40 40 80 80 Q 120 120 80 160"/>
+    <rect x="30" y="30" width="100" height="100" rx="6"/>
+  </g>
+  <g fill="#2F5F9E" opacity="0.5">
+    <circle cx="80" cy="80" r="7"/>
+    <path d="M80 56 q7 16 0 24 q-7-8 0-24Z"/>
+    <path d="M80 104 q7-16 0-24 q-7 8 0 24Z"/>
+    <path d="M56 80 q16 7 24 0 q-8-7-24 0Z"/>
+    <path d="M104 80 q-16 7-24 0 q8-7 24 0Z"/>
+  </g>
+  <g fill="#E3A13C" opacity="0.6">
+    <circle cx="80" cy="80" r="3.2"/>
+    <circle cx="0" cy="0" r="4"/><circle cx="160" cy="0" r="4"/>
+    <circle cx="0" cy="160" r="4"/><circle cx="160" cy="160" r="4"/>
+  </g>
+  <g fill="#6E8C57" opacity="0.45">
+    <path d="M30 30 q14 2 18 16 q-16-2-18-16Z"/>
+    <path d="M130 30 q-14 2-18 16 q16-2 18-16Z"/>
+    <path d="M30 130 q14-2 18-16 q-16 2-18 16Z"/>
+    <path d="M130 130 q-14-2-18-16 q16 2 18 16Z"/>
+  </g>
+</svg>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Suhoor Circle — Ramadan, together, away from home</title>
+<meta name="description" content="A pod of friends wakes each other for suhoor, shares iftar, and finishes the Quran together. Built for students living away from family." />
+<meta name="theme-color" content="#1B4079" />
+<link rel="icon" href="assets/motif.svg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Petit+Formal+Script&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="tile-edge" aria-hidden="true"></div>
+
+  <main id="app" class="app"></main>
+
+  <nav id="tabbar" class="tabbar" hidden>
+    <button class="tab" data-tab="tonight"><span class="tab-mark">◆</span><span>Tonight</span></button>
+    <button class="tab" data-tab="iftar"><span class="tab-mark">◆</span><span>Iftar</span></button>
+    <button class="tab" data-tab="khatm"><span class="tab-mark">◆</span><span>Khatm</span></button>
+    <button class="tab" data-tab="pod"><span class="tab-mark">◆</span><span>Pod</span></button>
+  </nav>
+
+  <div id="toast" class="toast" hidden></div>
+
+  <script src="config.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
